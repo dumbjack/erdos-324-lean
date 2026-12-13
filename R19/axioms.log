@@ -1,0 +1,34 @@
+'JSP000270.Round19.rational_place_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+'JSP000270.Round19.rational_place_norm_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round19.rational_valuation_intCast_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+'JSP000270.Round19.rational_radical_le_of_prime_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+'JSP000270.Round19.rational_radical_le_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round19.radical_common_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+'JSP000270.Round19.prime_dvd_base_product_of_signedPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round19.signedPowers_radical_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round19.signedPowers_radical_le_log_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+'JSP000270.Round19.coords_normalized_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round19.uniformFourHeight_of_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+'JSP000270.Round19.signedPowers_gcd_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round19.signedPowers_height_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round19.signedPowers_height_ge_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+'JSP000270.Round19.signed_collision_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round19.signedPowers_product_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+'JSP000270.Round14.scaled_collision_iff' depends on axioms: [propext]
+'JSP000270.Round14.primitive_implies_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+'JSP000270.Round15.positive_primitive_implies_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round15.shifted_sidon' depends on axioms: [propext, Quot.sound]
+EXIT=0
+'JSP000270.Round19.log_radical_product_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round19.positive_sidon_of_uniform_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round19.erdos324_of_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

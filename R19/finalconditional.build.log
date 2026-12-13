@@ -1,0 +1,4 @@
+'JSP000270.Round19.log_radical_product_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round19.positive_sidon_of_uniform_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round19.erdos324_of_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
