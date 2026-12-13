@@ -1,0 +1,4 @@
+'JSP000270.Round22.point_implies_ratio' depends on axioms: [propext]
+'JSP000270.Round22.finite_points_to_ratio_cover' depends on axioms: [propext, Quot.sound]
+'JSP000270.Round22.finite_points_eventually_shifted_sidon' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

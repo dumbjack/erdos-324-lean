@@ -1,0 +1,6 @@
+'JSP000270.Round21.coords_positive' depends on axioms: [propext, Quot.sound]
+'JSP000270.Round21.primitive_any_ratio_positive_sidon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round21.primitive_any_ratio_eventually_shifted_sidon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0
