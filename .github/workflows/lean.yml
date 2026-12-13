@@ -1,0 +1,41 @@
+name: Lean source build and axiom audit
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      GLIBC_TUNABLES: glibc.malloc.mmap_max=0:glibc.malloc.arena_max=1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout pinned upstream source
+        uses: actions/checkout@v4
+        with:
+          repository: openai/math
+          ref: 0a7d702ba75db81ba09de7600adeefcd637588c1
+          path: upstream
+          persist-credentials: false
+      - name: Install Lean toolchain manager
+        run: |
+          curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Configure runner and build
+        run: |
+          sudo sysctl -w vm.max_map_count=1048576
+          bash scripts/build.sh "$GITHUB_WORKSPACE/upstream"
+      - name: Archive actual build and audit logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lean-build-evidence
+          path: |
+            ci-build.log
+            ci-axioms.log
+            upstream/lean/lake-manifest.json
+          if-no-files-found: warn
